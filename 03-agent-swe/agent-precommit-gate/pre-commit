@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+reject() {
+    printf '\033[31mREJECT  %s\033[0m\n' "$1" >&2
+    exit 1
+}
+if [ -f package.json ]; then
+    npm test || reject 'npm test'
+elif [ -f pyproject.toml ] || [ -d tests ]; then
+    ruff check . || reject 'ruff'
+    pytest -q || reject 'pytest'
+else
+    reject 'no supported project'
+fi
+printf 'PASS  checks complete\n'

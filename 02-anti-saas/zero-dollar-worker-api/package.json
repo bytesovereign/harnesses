@@ -1,0 +1,14 @@
+{
+  "name": "zero-dollar-worker-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "test": "node --test test.mjs",
+    "check": "wrangler types && tsc --noEmit --strict --skipLibCheck --target es2022 --lib es2022 worker-configuration.d.ts src/index.ts"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2",
+    "wrangler": "4.177.0"
+  }
+}

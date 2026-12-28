@@ -1,0 +1,4 @@
+name = "byte-sovereign-webhook"
+main = "src/index.ts"
+# Match the workerd build in package-lock.json.
+compatibility_date = "2026-12-17"
