@@ -18,3 +18,8 @@ Pragmatic AI & software engineering harnesses. No hype, no SaaS tax. Every video
 | 5 | [Offline retrieval](01-local-ai/sqlite-local-rag/) | Index text and query local embeddings |
 | 6 | [Agent instructions](03-agent-swe/agents-md-template/) | Adapt four repository rules |
 | 7 | [Worker API](02-anti-saas/zero-dollar-worker-api/) | Test a JSON endpoint and authenticated webhook locally |
+
+### Additional Week 1 harnesses
+
+- [Structured workflow loop](03-agent-swe/structured-workflow-loop/) validates model output against a strict Pydantic schema and allows up to three corrective retries.
+- [Minimal Gym agent](04-rl-training/minimal-gym-agent/) trains a CPU PPO policy in a custom Gymnasium environment and evaluates it separately.
